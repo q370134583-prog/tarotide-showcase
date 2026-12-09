@@ -29,9 +29,12 @@ appointment — it is software, and it says so on every reading.
 
 ## Screenshots
 
-| Home | Pricing |
+| English | 中文 |
 |---|---|
-| ![Home](shots/home.png) | ![Pricing](shots/pricing.png) |
+| ![Home — English](shots/home-en.png) | ![首页 — 中文](shots/home-zh.png) |
+
+The product ships in both languages from the same build — copy lives in a single bilingual
+dictionary, so switching language never touches component code.
 
 Card art, illustrated for all 78 cards in a single gold-ink style:
 
