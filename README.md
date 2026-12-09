@@ -37,7 +37,9 @@ appointment — it is software, and it says so on every reading.
 The product ships in both languages from the same build — copy lives in a single bilingual
 dictionary, so switching language never touches component code.
 
-Card art, illustrated for all 78 cards in a single gold-ink style:
+Card art: all 78 faces in one engraved style — gold line on black, so the deck reads as a set
+rather than a collection of pictures. (The faces are AI-generated in that single style and then
+selected card by card; the draw and the reading are separate systems, described below.)
 
 <img src="shots/card-fool.jpg" width="180" alt="The Fool"> <img src="shots/card-magician.jpg" width="180" alt="The Magician"> <img src="shots/card-star.jpg" width="180" alt="The Star">
 
