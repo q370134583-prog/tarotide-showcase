@@ -3,6 +3,7 @@
 **Honest AI tarot readings — pull a card, get a structured reading.**
 
 Live at **[mytarotide.com](https://mytarotide.com)** · English & 中文
+· X: **[@Mytarotide](https://x.com/Mytarotide)**
 
 ---
 
