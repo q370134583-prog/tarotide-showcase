@@ -38,7 +38,12 @@ dictionary, so switching language never touches component code.
 
 Card art, illustrated for all 78 cards in a single gold-ink style:
 
-<img src="shots/card-fool.jpg" width="180" alt="The Fool"> <img src="shots/card-lovers.jpg" width="180" alt="The Lovers"> <img src="shots/card-star.jpg" width="180" alt="The Star">
+<img src="shots/card-fool.jpg" width="180" alt="The Fool"> <img src="shots/card-magician.jpg" width="180" alt="The Magician"> <img src="shots/card-star.jpg" width="180" alt="The Star">
+
+The face cards are full-bleed engravings — their frame is the ornamental corner scrollwork drawn
+into the artwork itself. The back of the deck carries the brand mark, cut in gold line on black:
+
+<img src="shots/cardback.png" width="168" alt="Card back — crescent moon over the tide"> <img src="shots/logo.png" width="112" alt="Tarotide app icon">
 
 ## How a reading is produced
 
