@@ -1,6 +1,6 @@
 # Tarotide
 
-**Honest AI tarot readings — pull a card, get a structured reading.**
+**An entertainment self-reflection app — draw a card, get a structured piece of writing.**
 
 Live at **[mytarotide.com](https://mytarotide.com)** · English & 中文
 · X: **[@Mytarotide](https://x.com/Mytarotide)**
@@ -9,10 +9,11 @@ Live at **[mytarotide.com](https://mytarotide.com)** · English & 中文
 
 ## What it is
 
-Tarotide is a web app that turns a question you write into a structured tarot reading.
+Tarotide is an entertainment web app that turns a question you write into a structured piece of
+self-reflection writing, using a tarot-style deck as writing prompts.
 
 You write your question, draw cards yourself from a face-down deck, and the app generates a
-reading built in four layers: a one-line verdict, a spread overview, a card-by-card deep dive,
+text built in four layers: a one-line verdict, a spread overview, a card-by-card deep dive,
 and three concrete suggested actions. You can keep asking follow-up questions on the same
 spread instead of redrawing until you get an answer you like.
 
@@ -48,7 +49,7 @@ into the artwork itself. The back of the deck carries the brand mark, cut in gol
 
 <img src="shots/cardback.png" width="168" alt="Card back — crescent moon over the tide"> <img src="shots/logo.png" width="112" alt="Tarotide app icon">
 
-## How a reading is produced
+## How a text is produced
 
 ```
 question ──► draw (client, CSPRNG) ──► 78-card RWS knowledge base
@@ -60,9 +61,9 @@ question ──► draw (client, CSPRNG) ──► 78-card RWS knowledge base
                           credit ledger commit ──► saved to account
 ```
 
-The 78 Rider-Waite-Smith cards are stored as structured data — upright and reversed meanings,
+The 78 cards of the Rider-Waite-Smith deck are stored as structured data — upright and reversed meanings,
 element, suit, imagery notes. The relevant slice is attached to the prompt, so the model
-interprets from a supplied knowledge base rather than from whatever it remembers about tarot.
+interprets from a supplied knowledge base rather than from whatever it happens to remember.
 
 If generation fails, the credit is released. Failed generations are never charged.
 
@@ -107,4 +108,5 @@ matter for users and payment partners.
 ---
 
 <sub>Tarotide is operated by an individual developer. Payments are processed by Dodo Payments as
-merchant of record. Tarot readings are for entertainment and self-reflection only.</sub>
+merchant of record. Card draws and generated texts are for entertainment and self-reflection
+only. No predictions, no advice, no human readers.</sub>
