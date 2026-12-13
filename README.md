@@ -44,8 +44,9 @@ selected card by card; the draw and the reading are separate systems, described 
 
 <img src="shots/card-fool.jpg" width="180" alt="The Fool"> <img src="shots/card-magician.jpg" width="180" alt="The Magician"> <img src="shots/card-star.jpg" width="180" alt="The Star">
 
-The face cards are full-bleed engravings — their frame is the ornamental corner scrollwork drawn
-into the artwork itself. The back of the deck carries the brand mark, cut in gold line on black:
+The face cards are full-bleed engravings: inside the artwork, ornamental corner scrollwork does
+the work of a frame. They are shown here with a thin gold border so the card edge stays visible
+against a dark background. The back of the deck carries the brand mark, cut in gold line on black:
 
 <img src="shots/cardback.png" width="168" alt="Card back — crescent moon over the tide"> <img src="shots/logo.png" width="112" alt="Tarotide app icon">
 
