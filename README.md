@@ -1,5 +1,7 @@
 # Tarotide
 
+**English** · [中文](README.zh-CN.md)
+
 **An entertainment self-reflection app — draw a card, get a structured piece of writing.**
 
 Live at **[mytarotide.com](https://mytarotide.com)** · English & 中文
